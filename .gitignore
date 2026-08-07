@@ -45,3 +45,14 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Data files
+data/database/
+data/raw/
+data/processed/
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
